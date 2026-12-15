@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T04:56:59.019773+00:00",
+  "updated_at": "2026-12-15T06:10:24.774457+00:00",
   "filters": {
     "min_price": 5.0,
     "min_avg_weekly_vol": 100000,
     "min_piotroski": 7
   },
-  "total_breakouts_before_piotroski": 0,
+  "total_breakouts_before_piotroski": 7,
   "qualified_count": 0,
   "stocks": []
 }
